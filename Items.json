@@ -1,26 +1,5 @@
 [
-  {
-    "stringResourceId": "Cheese",
-    "itemCategoryId": "Black Widow",
-    "itemQuantity": "250 gm",
-    "item_price": 94,
-    "imageResourceId": "https://kachraseth590.github.io/android_Api/cheese.jpeg"
-  },
-  {
-    "stringResourceId": "Milk",
-    "itemCategoryId": "Black Widow",
-    "itemQuantity": "500 ml",
-    "item_price": 24,
-    "imageResourceId": "https://kachraseth590.github.io/android_Api/milk.jpeg"
-  },
-  {
-    "stringResourceId": "Paneer",
-    "itemCategoryId": "Black Widow",
-    "itemQuantity": "1 kg",
-    "item_price": 300,
-    "imageResourceId": "https://kachraseth590.github.io/android_Api/paneer.jpg"
-  },
-  {
+{
     "stringResourceId": "Action Figure",
     "itemCategoryId": "Hulk",
     "itemQuantity": "1 Unit",
@@ -47,13 +26,6 @@
     "itemQuantity": "1 Unit",
     "item_price": 1299,
     "imageResourceId": "https://kachraseth590.github.io/android_Api/helmet.jpg"
-  },
-  {
-    "stringResourceId": "Black Widow Bra",
-    "itemCategoryId": "Black Widow",
-    "itemQuantity": "1 Unit",
-    "item_price": 149,
-    "imageResourceId": "https://kachraseth590.github.io/android_Api/blackwidowbra.jpg"
   },
   {
     "stringResourceId": "Black Widow Toy",
